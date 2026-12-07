@@ -10,7 +10,7 @@ Nothing is posted, published or uploaded unless you do it yourself. The screensh
 
 - [[Getting Started]] — your first book in about 5 minutes
 - [[Install and Update]] — Windows installer, the Update shortcut, pip, Mac and Linux
-- [[Troubleshooting-FAQ|Troubleshooting / FAQ]]
+- [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
 
 ## The app, page by page

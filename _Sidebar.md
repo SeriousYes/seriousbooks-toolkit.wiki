@@ -33,5 +33,5 @@
 - [[Grok Features]]
 
 **Help**
-- [[Troubleshooting-FAQ|Troubleshooting / FAQ]]
+- [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
