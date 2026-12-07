@@ -4,7 +4,7 @@ Welcome. **SeriousBooks Toolkit** is a free, open-source (MIT) app that lives on
 
 Nothing is posted, published or uploaded unless you do it yourself. The screenshots in this wiki use the invented sample book *The Lighthouse at Marrow Bay* by Sam Example.
 
-**This wiki describes version 0.15.0.**
+**This wiki describes version 0.15.1.**
 
 ![Demo: open the sample book, build the EPUB, see the Contents page, a LitRPG box and the Royal Road preview](https://raw.githubusercontent.com/SeriousYes/seriousbooks-toolkit/master/docs/images/demo.gif)
 

@@ -4,7 +4,7 @@
 
 You do not need Git, and you do not need to type any commands.
 
-1. Open the [latest release](https://github.com/SeriousYes/seriousbooks-toolkit/releases/latest) and download **SeriousBooks-Toolkit-0.15.0-windows-install.zip**, then unzip it. (Or download [Install-SeriousBooks.bat](https://raw.githubusercontent.com/SeriousYes/seriousbooks-toolkit/master/install/windows/Install-SeriousBooks.bat) directly. If your browser shows the text of the file, use **Save As** and keep the `.bat` ending.)
+1. Open the [latest release](https://github.com/SeriousYes/seriousbooks-toolkit/releases/latest) and download the Windows install zip (**SeriousBooks-Toolkit-0.15.1-windows-install.zip**), then unzip it. (Or download [Install-SeriousBooks.bat](https://raw.githubusercontent.com/SeriousYes/seriousbooks-toolkit/master/install/windows/Install-SeriousBooks.bat) directly. If your browser shows the text of the file, use **Save As** and keep the `.bat` ending.)
 2. Double-click **Install-SeriousBooks.bat**.
 3. If Windows warns that the file came from the internet, click **More info**, then **Run anyway**. The installer is a short open-source script; you can open it in Notepad first to read it.
 4. When it says **All set**, close the window. Double-click the new **SeriousBooks Toolkit** shortcut on your Desktop (or in the Start menu).
@@ -41,10 +41,10 @@ You can read the script before running it. To update, run it again.
 
 ## pip (for people who use Python)
 
-The toolkit is not on PyPI. Install it from the release file instead. You need Python 3.10 or newer.
+The toolkit is on [PyPI](https://pypi.org/project/seriousbooks-toolkit/). You need Python 3.10 or newer.
 
 ```bash
-pip install https://github.com/SeriousYes/seriousbooks-toolkit/releases/download/v0.15.0/seriousbooks_toolkit-0.15.0-py3-none-any.whl
+pip install seriousbooks-toolkit
 seriousbooks gui
 ```
 
@@ -54,11 +54,11 @@ On Windows, if you would rather not use the installer:
 mkdir %USERPROFILE%\seriousbooks
 cd /d %USERPROFILE%\seriousbooks
 python -m venv .venv
-.venv\Scripts\python -m pip install https://github.com/SeriousYes/seriousbooks-toolkit/releases/download/v0.15.0/seriousbooks_toolkit-0.15.0-py3-none-any.whl
+.venv\Scripts\python -m pip install seriousbooks-toolkit
 .venv\Scripts\seriousbooks gui
 ```
 
-To update a pip install, run the same `pip install` command again with the newer version number in the file name.
+To update a pip install, run `pip install --upgrade seriousbooks-toolkit`.
 
 The official EPUB validator, **epubcheck**, is optional. It needs Java 11 or newer plus `pip install epubcheck`.
 
