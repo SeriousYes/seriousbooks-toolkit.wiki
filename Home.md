@@ -6,6 +6,8 @@ Nothing is posted, published or uploaded unless you do it yourself. The screensh
 
 **This wiki describes version 0.15.0.**
 
+![Demo: open the sample book, build the EPUB, see the Contents page, a LitRPG box and the Royal Road preview](https://raw.githubusercontent.com/SeriousYes/seriousbooks-toolkit/master/docs/images/demo.gif)
+
 ## Start here
 
 - [[Getting Started]] — your first book in about 5 minutes
