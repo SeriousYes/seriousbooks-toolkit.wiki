@@ -35,3 +35,4 @@
 **Help**
 - [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
+- [Say hi (Discussions)](https://github.com/SeriousYes/seriousbooks-toolkit/discussions)

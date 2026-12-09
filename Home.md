@@ -14,6 +14,7 @@ Nothing is posted, published or uploaded unless you do it yourself. The screensh
 - [[Install and Update]] — Windows installer, the Update shortcut, pip, Mac and Linux
 - [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
+- [Say hi (Discussions)](https://github.com/SeriousYes/seriousbooks-toolkit/discussions) — using the toolkit? Say hello, ask a question or share an idea.
 
 ## The app, page by page
 
