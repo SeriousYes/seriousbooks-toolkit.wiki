@@ -36,3 +36,4 @@
 - [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
 - [Say hi (Discussions)](https://github.com/SeriousYes/seriousbooks-toolkit/discussions)
+- [Discord (SeriousServer)](https://discord.gg/JqnUaGYPZG)

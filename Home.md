@@ -15,6 +15,7 @@ Nothing is posted, published or uploaded unless you do it yourself. The screensh
 - [[Troubleshooting / FAQ|Troubleshooting-FAQ]]
 - [[Contact]]
 - [Say hi (Discussions)](https://github.com/SeriousYes/seriousbooks-toolkit/discussions) — using the toolkit? Say hello, ask a question or share an idea.
+- [Discord (SeriousServer)](https://discord.gg/JqnUaGYPZG) — join the server and chat in the EPUB Builder channel.
 
 ## The app, page by page
 

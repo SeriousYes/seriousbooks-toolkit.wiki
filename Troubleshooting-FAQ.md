@@ -22,6 +22,6 @@
 
 **Uninstall: are my books deleted?** No. Uninstall removes the program and its shortcuts only. Your books and the `_master` folder stay.
 
-**I need to send a bug report.** Use **About > Copy log for support**, and say what you clicked and what you expected. Please do not send unpublished manuscript text, API keys or personal data. See [[Contact]]. Just want to say hi, ask a question or share an idea? Try the [Discussions](https://github.com/SeriousYes/seriousbooks-toolkit/discussions).
+**I need to send a bug report.** Use **About > Copy log for support**, and say what you clicked and what you expected. Please do not send unpublished manuscript text, API keys or personal data. See [[Contact]]. Just want to say hi, ask a question or share an idea? Try the [Discussions](https://github.com/SeriousYes/seriousbooks-toolkit/discussions), or chat on [Discord (SeriousServer)](https://discord.gg/JqnUaGYPZG).
 
 **I use a Mac or Linux.** See [[Install and Update]].
